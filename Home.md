@@ -7,10 +7,15 @@ Welcome to the cis4355_KL_BM wiki!
 
 
 ### Wiki Table of Contents
+
 [[Cloud Architecture]]
+
 [[GCP Services]]
-[[Securiy Configurations]]
+
+[[Security Configurations]]
+
 [[Deployment Guide]]
+
 [[Final Report]]
 
 ### GCP Services Used
