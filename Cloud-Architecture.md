@@ -63,4 +63,21 @@ target tags: none
 source filters: 130.211.0.0/22 & 35.191.0.0/16
 protocols & ports: tcp 5000
 
+**allow-ssh-from-iap**
+priority: 1000
+type: ingress
+target tags: none
+source filter: 35.235.240.0/20
+protocols & ports: tcp 22
+
+**cis4355-allow-internal-traffic**
+priority: 1000
+type: ingress
+target tag: none
+source filters: 10.0.1.0/24, 10.0.2.0/24, 10.0.3.0/24
+protocols & ports: all
+
+**cis4355-project-vpc-all-custom**
+priority: 
+
 
