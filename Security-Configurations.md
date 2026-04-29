@@ -11,8 +11,6 @@
 
 ## NGFW Firewall Rules
 
-### VPC Firewall Rules Detail
-
 | Name | Type | Targets | Filters | Protocols / Ports | Action | Priority | Network | Logs |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **allow-backend-to-sql-egress** | Egress | `backend-server` | `10.10.1.3/32` | `tcp:3306` | Allow | 100 | `cis4355-project-vpc` | Off |
