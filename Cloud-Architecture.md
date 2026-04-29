@@ -77,7 +77,19 @@ target tag: none
 source filters: 10.0.1.0/24, 10.0.2.0/24, 10.0.3.0/24
 protocols & ports: all
 
-**cis4355-project-vpc-all-custom**
-priority: 
+**cis4355-project-vpc-allow-custom**
+priority: 65534
+type: ingress
+target tag: none
+source filters: 10.0.1.0/24, 10.0.2.0/24, 10.0.3.0/24
+protocols & ports: all
+
+**cis4355-project-vpc-allow-icmp**
+priority: 65534
+type: ingress
+target tags: none
+source filters: 10.0.1.0/24
+protocols & ports: icmp
+
 
 
