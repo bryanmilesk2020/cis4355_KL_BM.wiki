@@ -20,6 +20,10 @@
 | **allow-ssh-from-iap** | Ingress | Apply to all | `35.235.240.0/20` | `tcp:22` | Allow | 1000 | `cis4355-project-vpc` | Off |
 | **cis4355-allow-internal-traffic** | Ingress | Apply to all | `10.0.1.0/24`, `10.0.2.0/24`, `10.0.3.0/24` | All | Allow | 1000 | `cis4355-project-vpc` | On |
 | **cis4355-project-vpc-allow-custom** | Ingress | Apply to all | `10.0.1.0/24`, `10.0.2.0/24`, `10.0.3.0/24` | All | Allow | 65534 | `cis4355-project-vpc` | Off |
-| **cis4355-project-vpc-allow-icmp** | Ingress | Apply to all | `10.0.1.0/24` | `icmp` | Allow | 65534 | `cis4355-project-vpc` | Off |
+| **cis4355-project-vpc-allow-icmp** | Ingrenamess | Apply to all | `10.0.1.0/24` | `icmp` | Allow | 65534 | `cis4355-project-vpc` | Off |
 
 ## Secret Manager
+
+'db-name': database identifier
+'db-pass': password to database instance
+'db-user': database user
