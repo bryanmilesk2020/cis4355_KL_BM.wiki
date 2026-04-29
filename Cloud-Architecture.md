@@ -36,60 +36,60 @@
 
 ### Firewall Rules
 **allow-backend-to-sql-egress**
-priority: 100
-type: egress
-target tags: backend-server
-destination filters: 10.10.1.3/32
-protocols & ports: tcp 3306
+* priority: 100
+* type: egress
+* target tags: backend-server
+* destination filters: 10.10.1.3/32
+* protocols & ports: tcp 3306
 
 **allow-backend-port-5000**
-priority: 1000
-type: ingress
-target tags: backend-server
-source filters: 0.0.0.0/0
-protocols & ports: tcp 5000
+* priority: 1000
+* type: ingress
+* target tags: backend-server
+* source filters: 0.0.0.0/0
+* protocols & ports: tcp 5000
 
 **allow-backend-to-sql**
-priority: 1000
-type: ingress
-target tags: none
-source filters: 10.0.2.0/24
-protocols & ports: tcp 3306
+* priority: 1000
+* type: ingress
+* target tags: none
+* source filters: 10.0.2.0/24
+* protocols & ports: tcp 3306
 
 **allow-lb-to-flask**
-priority: 1000
-type: ingress
-target tags: none
-source filters: 130.211.0.0/22 & 35.191.0.0/16
-protocols & ports: tcp 5000
+* priority: 1000
+* type: ingress
+* target tags: none
+* source filters: 130.211.0.0/22 & 35.191.0.0/16
+* protocols & ports: tcp 5000
 
 **allow-ssh-from-iap**
-priority: 1000
-type: ingress
-target tags: none
-source filter: 35.235.240.0/20
-protocols & ports: tcp 22
+* priority: 1000
+* type: ingress
+* target tags: none
+* source filter: 35.235.240.0/20
+* protocols & ports: tcp 22
 
 **cis4355-allow-internal-traffic**
-priority: 1000
-type: ingress
-target tag: none
-source filters: 10.0.1.0/24, 10.0.2.0/24, 10.0.3.0/24
-protocols & ports: all
+* priority: 1000
+* type: ingress
+* target tag: none
+* source filters: 10.0.1.0/24, 10.0.2.0/24, 10.0.3.0/24
+* protocols & ports: all
 
 **cis4355-project-vpc-allow-custom**
-priority: 65534
-type: ingress
-target tag: none
-source filters: 10.0.1.0/24, 10.0.2.0/24, 10.0.3.0/24
-protocols & ports: all
+* priority: 65534
+* type: ingress
+* target tag: none
+* source filters: 10.0.1.0/24, 10.0.2.0/24, 10.0.3.0/24
+* protocols & ports: all
 
 **cis4355-project-vpc-allow-icmp**
-priority: 65534
-type: ingress
-target tags: none
-source filters: 10.0.1.0/24
-protocols & ports: icmp
+* priority: 65534
+* type: ingress
+* target tags: none
+* source filters: 10.0.1.0/24
+* protocols & ports: icmp
 
 
 
