@@ -24,6 +24,6 @@
 
 ## Secret Manager
 
-'db-name': database identifier
-'db-pass': password to database instance
-'db-user': database user
+* 'db-name': database identifier
+* 'db-pass': password to database instance
+* 'db-user': database user
