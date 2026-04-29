@@ -52,12 +52,12 @@ backend code on the VM instance to harden the cloud environment.
 
 9. ## **Cloud Logging**
 
-**What is it?**
+**What is it?** Service that allows you to store, search, analyze, monitor, and alert on logging data and events from Google Cloud.
 
-**Purpose in project:**
+**Purpose in project:** Have an audit trail concerning user requests the VM instance is handling.
 
 10. ## **CDN (unsuccessful)**
 
-**What is it?**
+**What is it?** Caches external http(s) content close to users instead of requesting it from a remote server.
 
-**Purpose in project:**
+**Purpose in project:** Store commonly request pages. However, we weren't able to configure it on our project, because GCP requires you to have a global external load balancer, but we had a regional external load balancer.
