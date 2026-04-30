@@ -8,6 +8,7 @@
 | **Deny (403)** | WAF Rule | `request.path.matches('/admin.*')` | Blocks unauthorized access to administrative endpoints. | 1,000 |
 | **Throttle** | Rate Limiting | `true` (All Traffic) | Rate limits requests to prevent brute force and credential stuffing attempts. | 2,000 |
 | **Allow** | IP Allowlist | `*` (All IP addresses) | Default rule; allowed traffic unless overridden by higher priority rules. | 2,147,483,647 |
+| **Deny (403)** | IP Allowlist | evaluatePreconfiguredWaf('sqli-v422-canary') | combats SQL injection attacks | 700 |
 
 ## NGFW Firewall Rules
 
