@@ -21,7 +21,21 @@
 | **allow-ssh-from-iap** | Ingress | Apply to all | `35.235.240.0/20` | `tcp:22` | Allow | 1000 | `cis4355-project-vpc` | Off |
 | **cis4355-allow-internal-traffic** | Ingress | Apply to all | `10.0.1.0/24`, `10.0.2.0/24`, `10.0.3.0/24` | All | Allow | 1000 | `cis4355-project-vpc` | On |
 | **cis4355-project-vpc-allow-custom** | Ingress | Apply to all | `10.0.1.0/24`, `10.0.2.0/24`, `10.0.3.0/24` | All | Allow | 65534 | `cis4355-project-vpc` | Off |
-| **cis4355-project-vpc-allow-icmp** | Ingrenamess | Apply to all | `10.0.1.0/24` | `icmp` | Allow | 65534 | `cis4355-project-vpc` | Off |
+| **cis4355-project-vpc-allow-icmp** | Ingress | Apply to all | `10.0.1.0/24` | `icmp` | Allow | 65534 | `cis4355-project-vpc` | Off |
+| **deny-all-other-traffic** | Ingress | Apply to all | `0.0.0.0/0` | All | Deny| 65534 | `cis4355-project-vpc` | Off |
+
+**allow-backend-to-sql-egress** - permits traffic from VM instance to database instances' TCP 3306 port.
+**allow-backend-port-5000** - permits Load Balancer to access backend code (Flask) at port 5000.
+**allow-lb-to-flask** - redundant, does the same thing as allow-backend-port-5000.
+**allow-backend-to-sql** - permits traffic from database instance's TCP 3306 port to communicate to VM instance.
+**allow-ssh-from-iap** - allows you to ssh into vm instances using Google's IAP
+**cis4355-allow-internal-traffic** - allows all 3 subnets/tiers to communicate between each other
+**cis4355-project-vpc-allow-custom** - redundant, does the same thing as cis4355-allow-internal-traffic
+**cis4355-project-vpc-allow-icmp** - allows instances in 10.0.1.0/24 subnet to ping resources.
+**deny-all-other-traffic** - denies any other traffic that doesn't meet conditions of high priority NGFW rules. Blocks any ports not mentioned in other rules.
+**Shortcomings that still haven't been addressed:** If an attacker bypasses Cloud Armor WAF rules, and connects to port 5000, it can move laterally to the database, or to other subnets. 
+
+
 
 ## Secret Manager
 
