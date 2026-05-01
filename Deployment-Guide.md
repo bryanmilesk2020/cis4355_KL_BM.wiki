@@ -1,1 +1,1 @@
-Haven't yet gotten to configure terraform scripts.
+Haven't finished making the terraform scripts.
